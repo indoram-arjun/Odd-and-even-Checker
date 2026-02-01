@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="header-section">
+        <nav class="navbar">
+            <menu class="menu-icon">
+                <h3 class="logo">Odd and even Checker</h3>
+            </menu>
+            <ul class="menulink">
+                <li class="home">home</li>
+                <li class="about">about</li>
+                <li class="contact">contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-section">
+        <section class="father">
+            <section class="message-box">
+                <h3>To Check Number are Odd or Even!</h3>
+                <p>Please Enter Number in input box.</p>
+
+            </section>
+            <input type="number" name="" id="numberInput">
+            <button type="button" id="getnumber">Check</button>
+        </section>
+        <section class="output-box">
+            <div class="close">
+                <button id="close-btn" onclick="document.querySelector('.output-box').style.display='none'">X</button>
+            </div>
+            <h1 id="output">Your Number is : <span id="output-number"></span></h1>
+            <p id="output-message"> this is even</p>
+        </section>
+    </main>
+
+    <footer>
+        <h1>© 2024 Odd and Even Checker</h1>
+        <div class="links">
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Terms of Service</a> |
+            <a href="#">Contact Us</a>
+        </div>
+    </footer>
+
+    <script src="scrpit.js"></script>
+</body>
+
+</html>
